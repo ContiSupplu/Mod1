@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "equipment",
+	"ingredients": [
+		{
+			"item": "minecraft:netherite_sword"
+		},
+		{
+			"item": "ultimate_end_tier:end_ruby"
+		},
+		{
+			"item": "ultimate_end_tier:end_ruby"
+		},
+		{
+			"item": "ultimate_end_tier:endurium_ingot"
+		}
+	],
+	"result": {
+		"count": 1,
+		"id": "ultimate_end_tier:ruby_netherite_sword"
+	}
+}

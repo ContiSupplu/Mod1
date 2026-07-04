@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"X": {
+			"item": "ultimate_end_tier:endurium_ingot"
+		},
+		"E": {
+			"item": "minecraft:ender_eye"
+		}
+	},
+	"pattern": [
+		" X ",
+		"XEX",
+		" X "
+	],
+	"result": {
+		"count": 1,
+		"id": "ultimate_end_tier:end_ruby"
+	}
+}

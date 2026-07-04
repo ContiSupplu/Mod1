@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "ultimate_end_tier",
+	"version": "${version}",
+	"name": "Ultimate End Tier",
+	"description": "Endurium: an end-game ore found only in The End, with a full tool and armor tier above Netherite plus three unique ability weapons.",
+	"authors": [
+		"ContiSupply"
+	],
+	"contact": {},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/ultimate_end_tier/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.contisupply.ultimateendtier.UltimateEndTier"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

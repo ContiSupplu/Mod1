@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "ultimate_end_tier:item/end_upgraded_mace"
+	}
+}

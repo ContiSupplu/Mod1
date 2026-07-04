@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "ultimate_end_tier:item/endurium_boots"
+	}
+}

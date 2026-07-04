@@ -1,0 +1,26 @@
+{
+	"itemGroup.ultimate_end_tier.main": "Ultimate End Tier",
+
+	"block.ultimate_end_tier.endurium_ore": "Endurium Ore",
+	"item.ultimate_end_tier.raw_endurium": "Raw Endurium",
+	"item.ultimate_end_tier.endurium_ingot": "Endurium Ingot",
+	"item.ultimate_end_tier.end_ruby": "End Ruby",
+
+	"item.ultimate_end_tier.endurium_sword": "Endurium Sword",
+	"item.ultimate_end_tier.endurium_pickaxe": "Endurium Pickaxe",
+	"item.ultimate_end_tier.endurium_axe": "Endurium Axe",
+	"item.ultimate_end_tier.endurium_shovel": "Endurium Shovel",
+	"item.ultimate_end_tier.endurium_hoe": "Endurium Hoe",
+
+	"item.ultimate_end_tier.endurium_helmet": "Endurium Helmet",
+	"item.ultimate_end_tier.endurium_chestplate": "Endurium Chestplate",
+	"item.ultimate_end_tier.endurium_leggings": "Endurium Leggings",
+	"item.ultimate_end_tier.endurium_boots": "Endurium Boots",
+
+	"item.ultimate_end_tier.ruby_netherite_sword": "Ruby Netherite Sword",
+	"item.ultimate_end_tier.ruby_netherite_sword.tooltip": "Right-click: Ender Blink - teleport where you look",
+	"item.ultimate_end_tier.endurium_scythe": "Endurium Reaper Scythe",
+	"item.ultimate_end_tier.endurium_scythe.tooltip": "Reaps nearby foes and steals life with every hit",
+	"item.ultimate_end_tier.end_upgraded_mace": "End-Forged Mace",
+	"item.ultimate_end_tier.end_upgraded_mace.tooltip": "Smash attacks unleash a Void Shockwave"
+}

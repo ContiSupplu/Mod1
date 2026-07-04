@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"X": {
+			"item": "ultimate_end_tier:endurium_ingot"
+		}
+	},
+	"pattern": [
+		"X X",
+		"X X"
+	],
+	"result": {
+		"count": 1,
+		"id": "ultimate_end_tier:endurium_boots"
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smelting",
+	"category": "misc",
+	"ingredient": {
+		"item": "ultimate_end_tier:endurium_ore"
+	},
+	"result": {
+		"id": "ultimate_end_tier:endurium_ingot"
+	},
+	"experience": 2.0,
+	"cookingtime": 200
+}

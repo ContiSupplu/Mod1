@@ -1,0 +1,17 @@
+{
+	"replace": false,
+	"values": [
+		"ultimate_end_tier:endurium_sword",
+		"ultimate_end_tier:endurium_pickaxe",
+		"ultimate_end_tier:endurium_axe",
+		"ultimate_end_tier:endurium_shovel",
+		"ultimate_end_tier:endurium_hoe",
+		"ultimate_end_tier:endurium_helmet",
+		"ultimate_end_tier:endurium_chestplate",
+		"ultimate_end_tier:endurium_leggings",
+		"ultimate_end_tier:endurium_boots",
+		"ultimate_end_tier:ruby_netherite_sword",
+		"ultimate_end_tier:endurium_scythe",
+		"ultimate_end_tier:end_upgraded_mace"
+	]
+}

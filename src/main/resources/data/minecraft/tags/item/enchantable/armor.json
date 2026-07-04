@@ -1,0 +1,9 @@
+{
+	"replace": false,
+	"values": [
+		"ultimate_end_tier:endurium_helmet",
+		"ultimate_end_tier:endurium_chestplate",
+		"ultimate_end_tier:endurium_leggings",
+		"ultimate_end_tier:endurium_boots"
+	]
+}
